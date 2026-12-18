@@ -1,6 +1,6 @@
 {
-  "name": "사과 게임-위안",
-  "short_name": "사과 게임-위안",
+  "name": "사과게임(元)",
+  "short_name": "사과게임(元)",
   "description": "위안화 환율 사다리 게임과 과실 게임을 기록하는 노트",
   "lang": "ko",
   "start_url": "./",

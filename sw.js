@@ -1,5 +1,5 @@
 // 사과 게임-위안 서비스 워커: 인터넷이 없어도 앱이 열리게 해요.
-const CACHE = 'apple-game-cny-v1';
+const CACHE = 'apple-game-cny-v2';
 const SHELL = [
   './',
   './index.html',
